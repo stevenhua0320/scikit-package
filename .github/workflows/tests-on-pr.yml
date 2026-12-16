@@ -11,5 +11,6 @@ jobs:
       project: scikit-package
       c_extension: false
       headless: false
+      upload_coverage: false
     secrets:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
